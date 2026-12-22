@@ -1,5 +1,6 @@
 /* Palette A, "Sapienza blueprint" (approved 2026-12-22).
    Base hues are fixed; tints/shades below extend the same hues for colour blocks.
+   2026-12-22: roles inverted on request — red carries the bands, blue is the accent.
    Every text pairing is WCAG AA or better (ratios noted). */
 :root {
   --travertine: #F1F3F2;
@@ -9,12 +10,13 @@
   --graphite: #5B6470;
   --rule: #CDD3D6;
 
-  --blueprint-deep: #1F4470;   /* hero band; travertine on it 8.9:1 */
-  --blueprint-tint: #DCE6F1;   /* page-head band, chips; blueprint on it 5.6:1 */
-  --amaranth-tint: #F4E1E5;    /* chips; amaranth on it 7.5:1 */
-  --sky: #9CC0E8;              /* links on dark; 8.6:1 on ink */
+  --amaranth-deep: #6A1E30;    /* hero band; travertine on it 10.2:1, pink 6.8:1, sky 6.0:1 */
+  --blush: #E3C9CF;            /* secondary text on amaranth-deep; 7.3:1 */
+  --blueprint-tint: #DCE6F1;   /* chips, BibTeX; blueprint on it 5.6:1 */
+  --amaranth-tint: #F4E1E5;    /* page-head band, chips; amaranth on it 7.5:1, ink 12.9:1 */
+  --sky: #9CC0E8;              /* accent on dark: crop marks, hover; 8.6:1 on ink */
   --mist: #C8CED6;             /* secondary text on dark; 10.2:1 on ink */
-  --pink: #F2B8C6;             /* decorative accent on dark only */
+  --pink: #F2B8C6;             /* links on dark; 9.6:1 on ink, 6.8:1 on amaranth-deep */
 
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -35,11 +37,11 @@ body {
   text-rendering: optimizeLegibility;
   overflow-x: clip;
 }
-::selection { background: var(--pink); color: var(--ink); }
+::selection { background: var(--sky); color: var(--ink); }
 
-a { color: var(--blueprint); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-a:hover { color: var(--amaranth); }
-:focus-visible { outline: 2px solid var(--blueprint); outline-offset: 3px; border-radius: 2px; }
+a { color: var(--amaranth); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { color: var(--blueprint); }
+:focus-visible { outline: 2px solid var(--amaranth); outline-offset: 3px; border-radius: 2px; }
 
 h1, h2, h3 { margin: 0; font-weight: 600; line-height: 1.2; }
 p { margin: 0 0 1rem; }
@@ -54,20 +56,20 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .skip-link:focus { left: 1rem; top: 1rem; z-index: 10; }
 
 /* Header */
-.site-header { border-top: 4px solid var(--amaranth); border-bottom: 1px solid var(--rule); }
+.site-header { border-top: 4px solid var(--blueprint); border-bottom: 1px solid var(--rule); }
 .header-inner { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem; padding-top: 1.1rem; padding-bottom: 1rem; }
 .site-name { font: 600 1.125rem/1.2 var(--serif); color: var(--ink); text-decoration: none; }
 .nav { display: flex; flex-wrap: wrap; gap: .25rem 1.4rem; }
 .nav a { color: var(--ink); text-decoration: none; font-size: .9375rem; padding: .15rem 0; border-bottom: 2px solid transparent; }
-.nav a:hover { color: var(--amaranth); }
-.nav a[aria-current="page"] { color: var(--amaranth); border-bottom-color: var(--amaranth); }
-.home .site-header { border-bottom-color: var(--blueprint-deep); }
+.nav a:hover { color: var(--blueprint); }
+.nav a[aria-current="page"] { color: var(--blueprint); border-bottom-color: var(--blueprint); }
+.home .site-header { border-bottom-color: var(--amaranth-deep); }
 
 main { padding-bottom: 4rem; }
 
 /* Sub-page heads: light blueprint band with a faint drafting grid */
 .page-head {
-  --band: var(--blueprint-tint);
+  --band: var(--amaranth-tint);
   position: relative;
   padding: 3.25rem 0 2rem;
   margin-bottom: 1rem;
@@ -77,8 +79,8 @@ main { padding-bottom: 4rem; }
   position: absolute;
   inset: 0 -100vmax;
   background-image:
-    linear-gradient(to right, rgb(44 90 140 / .12) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(44 90 140 / .12) 1px, transparent 1px);
+    linear-gradient(to right, rgb(130 36 51 / .12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(130 36 51 / .12) 1px, transparent 1px);
   background-size: 2rem 2rem;
   pointer-events: none;
 }
@@ -88,7 +90,7 @@ main { padding-bottom: 4rem; }
 
 /* Home hero: dark blueprint sheet. The one loud element. */
 .hero {
-  --band: var(--blueprint-deep);
+  --band: var(--amaranth-deep);
   position: relative;
   display: grid;
   grid-template-columns: 1fr auto;
@@ -102,8 +104,8 @@ main { padding-bottom: 4rem; }
   position: absolute;
   inset: 0 -100vmax;
   background-image:
-    linear-gradient(to right, rgb(156 192 232 / .16) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(156 192 232 / .16) 1px, transparent 1px);
+    linear-gradient(to right, rgb(242 184 198 / .18) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(242 184 198 / .18) 1px, transparent 1px);
   background-size: 2rem 2rem;
   background-position: -1px -1px;
   pointer-events: none;
@@ -121,7 +123,7 @@ main { padding-bottom: 4rem; }
   justify-content: center;
   margin: 1.25rem 0 1.5rem;
   max-width: 22rem;
-  border-top: 1px solid var(--sky);
+  border-top: 1px solid var(--pink);
 }
 .dimension::before, .dimension::after {
   content: "";
@@ -129,33 +131,33 @@ main { padding-bottom: 4rem; }
   top: -6px;
   width: 1px;
   height: 11px;
-  background: var(--sky);
+  background: var(--pink);
 }
 .dimension::before { left: 0; }
 .dimension::after { right: 0; }
 .dimension span {
   margin-top: -.75em;
   padding: 0 .6rem;
-  background: var(--blueprint-deep);
-  color: var(--sky);
+  background: var(--amaranth-deep);
+  color: var(--pink);
   font-size: .8125rem;
   font-variant-numeric: tabular-nums;
 }
-.hero-role { font-size: 1.1875rem; line-height: 1.5; max-width: 30rem; margin-bottom: 1.25rem; color: var(--mist); }
+.hero-role { font-size: 1.1875rem; line-height: 1.5; max-width: 30rem; margin-bottom: 1.25rem; color: var(--blush); }
 .hero-role a { color: var(--travertine); }
-.hero .profile-links a { color: var(--sky); }
-.hero a:hover { color: var(--pink); }
-.hero :focus-visible { outline-color: var(--pink); }
+.hero .profile-links a { color: var(--pink); }
+.hero a:hover { color: var(--sky); }
+.hero :focus-visible { outline-color: var(--sky); }
 
 .portrait { margin: 0; width: 13.75rem; aspect-ratio: 5 / 6; position: relative; }
-.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; box-shadow: 10px 10px 0 var(--amaranth); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; box-shadow: 10px 10px 0 var(--blueprint); }
 .portrait::before, .portrait::after {
   /* crop marks, as on a technical drawing */
   content: "";
   position: absolute;
   z-index: 1;
   width: 16px; height: 16px;
-  border: 1.5px solid var(--pink);
+  border: 1.5px solid var(--sky);
   pointer-events: none;
 }
 .portrait::before { top: -9px; left: -9px; border-right: 0; border-bottom: 0; }
@@ -163,7 +165,7 @@ main { padding-bottom: 4rem; }
 .monogram {
   display: grid; place-items: center;
   width: 100%; height: 100%;
-  background: var(--amaranth);
+  background: var(--blueprint);
   color: var(--travertine);
   font: 600 4rem/1 var(--serif);
 }
@@ -179,7 +181,7 @@ main { padding-bottom: 4rem; }
   width: 2.25rem;
   height: 3px;
   margin-bottom: .6rem;
-  background: var(--amaranth);
+  background: var(--blueprint);
 }
 .prose p { max-width: 40rem; }
 .topics { color: var(--graphite); }
@@ -197,15 +199,15 @@ main { padding-bottom: 4rem; }
   align-self: start;
   padding: .1rem .5rem;
   border-radius: 3px;
-  background: var(--blueprint-tint);
-  color: var(--blueprint);
+  background: var(--amaranth-tint);
+  color: var(--amaranth);
   font-size: .8125rem;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
   margin-top: .2rem;
 }
 .entry-when {
-  color: var(--blueprint);
+  color: var(--amaranth);
   font-size: .875rem;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
@@ -227,7 +229,7 @@ main { padding-bottom: 4rem; }
 
 /* Publications */
 .year-group { padding-top: 2.5rem; }
-.year { font: 600 1.75rem/1 var(--serif); color: var(--amaranth); margin-bottom: .75rem; }
+.year { font: 600 1.75rem/1 var(--serif); color: var(--blueprint); margin-bottom: .75rem; }
 .pub-meta { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; padding-top: .2rem; }
 .pub-venue-short { color: var(--ink); font-weight: 600; font-size: .875rem; line-height: 1.3; }
 .pub-type {
@@ -237,34 +239,34 @@ main { padding-bottom: 4rem; }
   font-weight: 500;
   line-height: 1.5;
 }
-.type-journal    { background: var(--amaranth);       color: var(--travertine); }
-.type-conference { background: var(--blueprint);      color: var(--travertine); }
-.type-workshop   { background: var(--blueprint-tint); color: var(--blueprint); }
-.type-chapter    { background: var(--amaranth-tint);  color: var(--amaranth); }
+.type-journal    { background: var(--blueprint);       color: var(--travertine); }
+.type-conference { background: var(--amaranth);      color: var(--travertine); }
+.type-workshop   { background: var(--amaranth-tint); color: var(--amaranth); }
+.type-chapter    { background: var(--blueprint-tint);  color: var(--blueprint); }
 .type-preprint   { background: transparent; color: var(--graphite); box-shadow: inset 0 0 0 1px var(--graphite); }
 .pub-title { font: 500 1.0625rem/1.4 var(--sans); margin-bottom: .3rem; }
 .pub-authors { margin-bottom: .15rem; font-size: .9375rem; }
-.pub-authors .me { color: var(--amaranth); font-weight: 600; }
+.pub-authors .me { color: var(--blueprint); font-weight: 600; }
 .pub-venue { color: var(--graphite); font-size: .9375rem; margin-bottom: .45rem; }
 .pub-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.1rem; font-size: .875rem; }
 .bibtex[open] { flex-basis: 100%; }
 .bibtex summary {
   display: inline-block;
   cursor: pointer;
-  color: var(--blueprint);
+  color: var(--amaranth);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .2em;
   list-style: none;
 }
 .bibtex summary::-webkit-details-marker { display: none; }
-.bibtex[open] summary { color: var(--amaranth); }
+.bibtex[open] summary { color: var(--blueprint); }
 .bibtex pre {
   margin: .6rem 0 0;
   padding: .9rem 1rem;
   overflow-x: auto;
-  background: var(--blueprint-tint);
-  border-left: 3px solid var(--amaranth);
+  background: var(--amaranth-tint);
+  border-left: 3px solid var(--blueprint);
   font: .8125rem/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   color: var(--ink);
   white-space: pre;
@@ -273,9 +275,9 @@ main { padding-bottom: 4rem; }
 /* Footer: ink block that closes the page */
 .site-footer { --band: var(--ink); color: var(--mist); }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .75rem 2rem; padding-top: 1.75rem; padding-bottom: 2.5rem; }
-.site-footer a { color: var(--sky); }
-.site-footer a:hover { color: var(--pink); }
-.site-footer :focus-visible { outline-color: var(--pink); }
+.site-footer a { color: var(--pink); }
+.site-footer a:hover { color: var(--sky); }
+.site-footer :focus-visible { outline-color: var(--sky); }
 .copyright { margin: 0; font-size: .875rem; }
 
 /* Small screens */
