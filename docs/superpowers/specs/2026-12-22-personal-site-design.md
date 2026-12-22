@@ -69,7 +69,7 @@ User picked 1.
 
 - **About**: photo, name, "PhD candidate in Engineering in Computer Science, Sapienza University of Rome", short bio from CV research-interests paragraph, research topics, news list (e.g., CAiSE 2026 LLM-SOA keynote, MODELS 2026 submission, IEEE Software 2026 paper, Adjunct Professor at San Raffaele 2025/26), contacts.
 - **Publications**: 15 entries from CV (2023–2026). Links: DOI/publisher where findable, code links for text2uml, ArchiLLM, ARTHUR, Cicero.
-- **Projects**: Ongoing — GAINAfrica (Jan 2026–), ARTHUR (KU Leuven), research codebases (SADR, LLM4COBOL). Past — MICS Spoke 8 (Nov 2024–Jun 2026), Electrospindle 4.0 (Oct 2022–Mar 2026), TopKontrol (2019–2026), Giustizia Agile (Nov 2022–Oct 2023), AI for HVAC design (Smart4Gen). Fields: role, period, funding/partner, short description, link.
+- **Projects**: Ongoing — GAINAfrica (Jan 2026–). ARTHUR is a research paper (arXiv:2609.35281), listed under Publications, not Projects. Past — MICS Spoke 8 (Nov 2024–Jun 2026), Electrospindle 4.0 (Oct 2022–Mar 2026), TopKontrol (2019–2026), Giustizia Agile (Nov 2022–Oct 2023), AI for HVAC design (Smart4Gen). Fields: role, period, funding/partner, short description, link.
 - **Experience**: reverse chronological —
   - Smart4Gen, Rome — AI research collaborator, Jul 2025 – Dec 2025. Applied research collaboration with Sapienza DIAG on AI-assisted HVAC design (hydraulic flow algorithm, simulation and validation service). Partner names, internal codenames and infrastructure deliberately omitted.
   - KU Leuven (LIRIS, Prof. Monique Snoeck) — Voluntary Research Fellow Jan 2025–Dec 2026; visits Jan–Apr 2025 and Jan–Apr 2026.
@@ -112,3 +112,5 @@ index.md  publications.md  projects.md  experience.md  teaching.md
 - Publications: 16, not 15. Crossref surfaced a 2026 *Software and Systems Modeling* article (Calamo, Mecella, Snoeck) missing from the CV. Only published work is listed; the MODELS 2026 ARTHUR submission is not claimed as accepted and has no news item.
 - No downloadable CV link until a redacted academic CV exists (the Europass PDF contains personal data).
 - Local preview runs in Docker (`ruby:3.3` + `github-pages` gem); the system Ruby 2.6 is too old.
+- MODELS 2026 rejected ARTHUR; the arXiv preprint is listed as a preprint, counted separately from peer-reviewed work.
+- Colour roles inverted on request: red (amaranth, deep #6A1E30) carries the bands, blue is the accent.

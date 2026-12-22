@@ -8,16 +8,6 @@
     research and technology transfer to local priorities. I work on distilling and deploying
     highly specialised LLMs for agriculture, healthcare, education and infrastructure.
 
-- name: ARTHUR
-  status: ongoing
-  period: 2026 – present
-  role: Developer, with KU Leuven (LIRIS)
-  summary: >-
-    A multi-agent LLM system that refactors legacy applications using conceptual models as
-    the reference. Developed during my second visit at KU Leuven; preprint on arXiv (2609.35281).
-  link: https://github.com/IlKaiser/ARTHUR
-  link_label: Code
-
 - name: MICS, Spoke 8
   status: finished
   period: Nov 2024 – Jun 2026

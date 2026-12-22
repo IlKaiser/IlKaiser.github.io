@@ -4,7 +4,7 @@
   summary: Companion repository for the BPMDS 2025 paper on LLM-generated UML class diagrams.
 - name: ARTHUR
   url: https://github.com/IlKaiser/ARTHUR
-  summary: Multi-agent LLM refactoring of legacy applications guided by conceptual models.
+  summary: Code for the paper <em>Is there a future for models in the LLM era?</em> (arXiv:2609.35281).
 - name: ArchiLLM
   url: https://github.com/IlKaiser/ArchiLLM
   summary: LLM-based approaches to software architecture.
