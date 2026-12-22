@@ -1,6 +1,10 @@
-<footer class="site-footer bleed">
-  <div class="wrap footer-inner">
+{% assign me = site.data.profile %}
+<footer class="site-footer wrap">
+  <a class="footer-mail" href="mailto:{{ me.email }}">{{ me.email }}</a>
+  <p class="footer-address micro">{{ me.department }}<br>{{ me.address }}</p>
+  <div class="footer-row micro">
     {% include profile-links.html %}
-    <p class="copyright">&copy; {{ site.time | date: "%Y" }} {{ site.data.profile.name }}</p>
+    <p>&copy; {{ site.time | date: "%Y" }} {{ me.name }}</p>
+    <a href="#top">Back to top</a>
   </div>
 </footer>

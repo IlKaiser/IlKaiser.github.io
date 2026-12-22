@@ -32,7 +32,7 @@ Then open http://localhost:4000.
 
 ## Palette
 
-Travertine `#F1F3F2`, Ink `#18212E`, Amaranth `#822433`, Blueprint `#2C5A8C`, Graphite `#5B6470`, Rule `#CDD3D6`. Defined once in `assets/css/main.css`.
+Travertine `#F1F3F2`, Ink `#18212E`, Amaranth `#822433`, Blueprint `#2C5A8C`, Graphite `#5B6470`, Rule `#CDD3D6`. Defined once in `assets/css/main.css`. Type: Inter Tight (everything) with an Instrument Serif italic for the logo initial. Amaranth and blueprint appear only as small dots and the author highlight.
 
 ## Search engines
 

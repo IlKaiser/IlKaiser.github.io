@@ -114,3 +114,4 @@ index.md  publications.md  projects.md  experience.md  teaching.md
 - Local preview runs in Docker (`ruby:3.3` + `github-pages` gem); the system Ruby 2.6 is too old.
 - MODELS 2026 rejected ARTHUR; the arXiv preprint is listed as a preprint, counted separately from peer-reviewed work.
 - Colour roles inverted on request: red (amaranth, deep #6A1E30) carries the bands, blue is the accent.
+- Redesign (2026-12-22): blueprint theme (grid bands, dimension line, crop marks) replaced by a minimal layout modelled on the Shah Studios portfolio (Awwwards nominee): travertine paper with grain, oversized uppercase name with the portrait set into the line, micro-caps metadata row (coordinates, live Rome clock), label/content rows on hairlines, large footer email. Same palette; colour now limited to dots (journal amaranth, conference blueprint, outlined for workshop/chapter/preprint) and the author highlight. Fonts: Inter Tight + Instrument Serif italic.

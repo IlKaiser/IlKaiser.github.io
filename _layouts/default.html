@@ -8,9 +8,8 @@
 {% include header.html %}
 <main id="main" class="wrap">
 {% if page.heading %}
-  <header class="page-head bleed">
-    <h1 class="page-title">{{ page.heading }}</h1>
-    {% if page.lede %}<p class="page-lede">{{ page.lede }}</p>{% endif %}
+  <header class="page-head">
+    <h1 class="page-title">{{ page.heading }}{% if page.count_of %}<span class="count" aria-label="{{ site.data[page.count_of] | size }} entries">{{ site.data[page.count_of] | size }}</span>{% endif %}</h1>
   </header>
 {% endif %}
 {{ content }}
