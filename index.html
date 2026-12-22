@@ -1,6 +1,11 @@
 ---
 layout: default
 body_class: home
+seo_title: "Marco Calamo | PhD Candidate in Computer Science, Sapienza University of Rome"
+description: >-
+  Marco Calamo is a PhD candidate in Engineering in Computer Science at Sapienza University of Rome,
+  researching Large Language Models for software architecture, model-driven engineering and industrial AI.
+person_schema: true
 ---
 {% assign me = site.data.profile %}
 <section class="hero bleed" aria-labelledby="hero-name">
@@ -12,7 +17,7 @@ body_class: home
   </div>
   <figure class="portrait">
     {% if me.photo != "" %}
-      <img src="{{ me.photo | relative_url }}" alt="Portrait of {{ me.name }}" width="220" height="264">
+      <img src="{{ me.photo | relative_url }}" alt="Portrait of {{ me.name }}" width="220" height="264" fetchpriority="high">
     {% else %}
       <span class="monogram" aria-hidden="true">MC</span>
     {% endif %}

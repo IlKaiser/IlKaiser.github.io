@@ -6,6 +6,12 @@ url: "https://ilkaiser.github.io"
 baseurl: ""
 lang: en
 
+# Search Console: paste the content="..." value of Google's HTML-tag verification here.
+google_site_verification: ""
+
+plugins:
+  - jekyll-sitemap
+
 markdown: kramdown
 kramdown:
   input: GFM
@@ -17,3 +23,7 @@ exclude:
   - Gemfile.lock
   - vendor/
   - .bundle/
+
+defaults:
+  - scope: { path: "assets" }
+    values: { sitemap: false }

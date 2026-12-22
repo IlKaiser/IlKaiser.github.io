@@ -1,0 +1,27 @@
+{% assign me = site.data.profile %}{% assign same = "" | split: "" %}{% for l in me.links %}{% if l.url != "" %}{% assign same = same | push: l.url %}{% endif %}{% endfor %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ "/" | absolute_url | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ "/#person" | absolute_url | jsonify }},
+    "name": {{ me.name | jsonify }},
+    "givenName": "Marco",
+    "familyName": "Calamo",
+    "jobTitle": {{ me.role | jsonify }},
+    "url": {{ "/" | absolute_url | jsonify }},
+    "image": {{ me.photo | absolute_url | jsonify }},
+    "email": {{ me.email | prepend: "mailto:" | jsonify }},
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": {{ me.affiliation | jsonify }},
+      "department": { "@type": "Organization", "name": {{ me.department | jsonify }}, "url": {{ me.department_url | jsonify }} }
+    },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": {{ me.affiliation | jsonify }} },
+    "knowsAbout": ["Large Language Models", "Retrieval-Augmented Generation", "Knowledge Graphs", "Model-Driven Engineering", "Software Architecture", "Conceptual Modeling", "Industry 4.0", "Industry 5.0"],
+    "sameAs": {{ same | jsonify }}
+  }
+}
+</script>
