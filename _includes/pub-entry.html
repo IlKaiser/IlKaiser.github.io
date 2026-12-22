@@ -2,6 +2,7 @@
 {% case p.type %}
   {% when "journal" %}{% assign type_label = "Journal" %}{% assign bib_type = "article" %}{% assign bib_venue = "journal" %}
   {% when "chapter" %}{% assign type_label = "Book chapter" %}{% assign bib_type = "incollection" %}{% assign bib_venue = "booktitle" %}
+  {% when "preprint" %}{% assign type_label = "Preprint" %}{% assign bib_type = "misc" %}{% assign bib_venue = "none" %}
   {% when "workshop" %}{% assign type_label = "Workshop" %}{% assign bib_type = "inproceedings" %}{% assign bib_venue = "booktitle" %}
   {% else %}{% assign type_label = "Conference" %}{% assign bib_type = "inproceedings" %}{% assign bib_venue = "booktitle" %}
 {% endcase %}
@@ -13,9 +14,10 @@
   <div class="pub-body">
     <h3 class="pub-title">{{ p.title }}</h3>
     <p class="pub-authors">{% for a in p.authors %}{% if a == site.data.profile.short_name %}<strong class="me">{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
-    <p class="pub-venue"><em>{{ p.venue }}</em>{% if p.volume %}, vol. {{ p.volume }}{% endif %}{% if p.pages %}, pp. {{ p.pages }}{% endif %}, {{ p.year }}</p>
+    <p class="pub-venue"><em>{{ p.venue }}</em>{% if p.arxiv %} arXiv:{{ p.arxiv }}{% endif %}{% if p.volume %}, vol. {{ p.volume }}{% endif %}{% if p.pages %}, pp. {{ p.pages }}{% endif %}, {{ p.year }}</p>
     <div class="pub-links">
       {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
+      {% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a><a href="https://arxiv.org/pdf/{{ p.arxiv }}">PDF</a>{% endif %}
       {% if p.url %}<a href="{{ p.url }}">Proceedings</a>{% endif %}
       {% if p.code %}<a href="{{ p.code }}">Code</a>{% endif %}
       <details class="bibtex">
@@ -23,7 +25,9 @@
 <pre><code>@{{ bib_type }}{ {{- p.key -}},
   title     = { {{- p.title -}} },
   author    = { {{- p.authors | join: " and " | replace: "and et al.", "and others" -}} },
-  {% if bib_venue == "journal" %}journal  {% else %}booktitle{% endif %} = { {{- p.venue -}} },{% if p.volume %}
+{% if p.arxiv %}  eprint        = { {{- p.arxiv -}} },
+  archivePrefix = {arXiv},
+  primaryClass  = { {{- p.arxiv_class | default: "cs.SE" -}} },{% else %}  {% if bib_venue == "journal" %}journal  {% else %}booktitle{% endif %} = { {{- p.venue -}} },{% endif %}{% if p.volume %}
   volume    = { {{- p.volume -}} },{% endif %}{% if p.pages %}
   pages     = { {{- p.pages | replace: "–", "--" -}} },{% endif %}{% if p.publisher %}
   publisher = { {{- p.publisher -}} },{% endif %}{% if p.doi %}

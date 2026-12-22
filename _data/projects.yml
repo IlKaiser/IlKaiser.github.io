@@ -14,7 +14,7 @@
   role: Developer, with KU Leuven (LIRIS)
   summary: >-
     A multi-agent LLM system that refactors legacy applications using conceptual models as
-    the reference. Developed during my second visit at KU Leuven.
+    the reference. Developed during my second visit at KU Leuven; preprint on arXiv (2609.35281).
   link: https://github.com/IlKaiser/ARTHUR
   link_label: Code
 

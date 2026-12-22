@@ -10,9 +10,11 @@ description: Publications by Marco Calamo on LLMs, software architecture, concep
 {% assign n_conf = pubs | where: "type", "conference" | size %}
 {% assign n_ws = pubs | where: "type", "workshop" | size %}
 {% assign n_ch = pubs | where: "type", "chapter" | size %}
+{% assign n_pre = pubs | where: "type", "preprint" | size %}
+{% assign n_peer = pubs | size | minus: n_pre %}
 {% assign scholar = site.data.profile.links | where: "label", "Google Scholar" | first %}
 {% assign dblp = site.data.profile.links | where: "label", "dblp" | first %}
-<p class="page-lede">{{ pubs | size }} publications: {{ n_journal }} journal articles, {{ n_conf }} conference papers, {{ n_ws }} workshop papers and {{ n_ch }} book chapters. Also listed on {% if scholar.url != "" %}<a href="{{ scholar.url }}">Google Scholar</a> and {% endif %}<a href="{{ dblp.url }}">dblp</a>.</p>
+<p class="page-lede">{{ n_peer }} peer-reviewed publications ({{ n_journal }} journal articles, {{ n_conf }} conference papers, {{ n_ws }} workshop papers, {{ n_ch }} book chapters){% if n_pre > 0 %} and {{ n_pre }} preprint{% if n_pre > 1 %}s{% endif %}{% endif %}. Also listed on {% if scholar.url != "" %}<a href="{{ scholar.url }}">Google Scholar</a> and {% endif %}<a href="{{ dblp.url }}">dblp</a>.</p>
 
 {% assign years = pubs | group_by: "year" | sort: "name" | reverse %}
 {% for y in years %}

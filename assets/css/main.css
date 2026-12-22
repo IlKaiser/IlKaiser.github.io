@@ -241,6 +241,7 @@ main { padding-bottom: 4rem; }
 .type-conference { background: var(--blueprint);      color: var(--travertine); }
 .type-workshop   { background: var(--blueprint-tint); color: var(--blueprint); }
 .type-chapter    { background: var(--amaranth-tint);  color: var(--amaranth); }
+.type-preprint   { background: transparent; color: var(--graphite); box-shadow: inset 0 0 0 1px var(--graphite); }
 .pub-title { font: 500 1.0625rem/1.4 var(--sans); margin-bottom: .3rem; }
 .pub-authors { margin-bottom: .15rem; font-size: .9375rem; }
 .pub-authors .me { color: var(--amaranth); font-weight: 600; }

@@ -1,6 +1,11 @@
 # Newest first. `date` is free text shown as-is.
 - date: Sep 2026
   text: >-
+    Preprint on arXiv: <a href="https://arxiv.org/abs/2609.35281"><em>Is there a future for models in
+    the LLM era?</em></a>, introducing ARTHUR, a multi-agent LLM approach to refactoring
+    MDE-generated legacy code.
+- date: Sep 2026
+  text: >-
     Journal article on generating UML class diagrams with LLMs published in
     <em>Software and Systems Modeling</em>.
 - date: Jun 2026

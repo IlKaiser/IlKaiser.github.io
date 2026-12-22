@@ -1,5 +1,5 @@
 # Newest first within each year; the page groups by `year`.
-# type: journal | conference | workshop | chapter
+# type: journal | conference | workshop | chapter | preprint (preprints need `arxiv: <id>`)
 # venue_short is the label in the left column; venue is the full name.
 # Optional: doi, url, code, note. `key` is the BibTeX key.
 
@@ -12,6 +12,17 @@
   venue: Software and Systems Modeling
   publisher: Springer
   doi: 10.1007/s10270-026-01427-0
+
+- key: calamo2026arthur
+  type: preprint
+  year: 2026
+  title: Is there a future for models in the LLM era?
+  authors: [M. Calamo, M. Mecella, M. Snoeck]
+  venue_short: arXiv
+  venue: arXiv preprint
+  arxiv: "2609.35281"
+  arxiv_class: cs.SE
+  code: https://github.com/IlKaiser/ARTHUR
 
 - key: calamo2026ieeesw
   type: journal
