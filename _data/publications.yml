@@ -3,6 +3,40 @@
 # venue_short is the label in the left column; venue is the full name.
 # Optional: doi, url, code, note. `key` is the BibTeX key.
 
+- key: sabetta2027teaming
+  type: journal
+  year: 2027
+  title: "Teaming or friction? Human–AI collaboration with a Multimodal Digital Intelligent Assistant in assembly manufacturing"
+  authors: [N. Sabetta, F. Bianchini, M. Calamo, F. Costantino, L. Lorenzo, M. Mecella, J. Rossi, S. Colabianchi]
+  venue_short: Comput. Ind.
+  venue: Computers in Industry
+  volume: "182"
+  pages: "104563"
+  publisher: Elsevier
+  doi: 10.1016/j.compind.2026.104563
+
+- key: calamo2026metroxraine
+  type: conference
+  year: 2026
+  title: Measurement Instrumentation and Computer Vision for Retrofitting Legacy Die-Cutters in Cardboard Manufacturing
+  authors: [M. Calamo, F. Leotta, M. Marinacci, M. Mecella, F. Monti]
+  venue_short: MetroXRAINE
+  venue: IEEE International Conference on Metrology for eXtended Reality, Artificial Intelligence and Neural Engineering (MetroXRAINE 2026)
+  pages: 24–29
+  publisher: IEEE
+  doi: 10.1109/MetroXRAINE70721.2026.11808171
+
+- key: kader2026cobol
+  type: workshop
+  year: 2026
+  title: "Traceable RAG for Legacy COBOL Comprehension: Integrating Architectural and Semantic Analysis"
+  authors: [H. A. Kader, E. Lilaj, M. Calamo, A. Coluzzi, F. Monti, G. Palumbo, G. Carotenuto, M. Mecella]
+  venue_short: ACM Ws.
+  venue: Proceedings of the 2nd International Workshop on AI for Software Modernization
+  pages: 25–28
+  publisher: ACM
+  doi: 10.1145/3843775.3844545
+
 - key: calamo2026sosym
   type: journal
   year: 2026
@@ -59,6 +93,17 @@
   pages: 3800–3809
   publisher: Elsevier
   doi: 10.1016/j.procs.2026.02.415
+
+- key: calamo2025icsocws
+  type: workshop
+  year: 2025
+  title: On the Feasibility of Identifying Microservice Early-Stage Architectures Using LLMs
+  authors: [M. Calamo, F. Monti, F. Spaziani, F. Leotta, M. Mecella]
+  venue_short: ICSOC Ws.
+  venue: Service-Oriented Computing – ICSOC 2025 Workshops, LNCS
+  pages: 479–491
+  publisher: Springer
+  doi: 10.1007/978-981-92-1766-3_38
 
 - key: verbruggen2025golden
   type: workshop
