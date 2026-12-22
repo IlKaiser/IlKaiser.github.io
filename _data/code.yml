@@ -1,0 +1,19 @@
+# Open-source research code, shown under "Code" on the Projects page.
+- name: text2uml
+  url: https://github.com/IlKaiser/text2uml
+  summary: Companion repository for the BPMDS 2025 paper on LLM-generated UML class diagrams.
+- name: ARTHUR
+  url: https://github.com/IlKaiser/ARTHUR
+  summary: Multi-agent LLM refactoring of legacy applications guided by conceptual models.
+- name: ArchiLLM
+  url: https://github.com/IlKaiser/ArchiLLM
+  summary: LLM-based approaches to software architecture.
+- name: SADR
+  url: https://github.com/IlKaiser/SADR
+  summary: Symbolic-assisted dense retrieval over Neo4j knowledge graphs, with explainable symbolic queries.
+- name: LLM4COBOL
+  url: https://github.com/IlKaiser/LLM4COBOL
+  summary: LLMs applied to COBOL legacy code.
+- name: Cicero
+  url: https://github.com/DIAG-Sapienza-BPM-Smart-Spaces/Cicero
+  summary: GPT-2 writing assistant for e-justice, from the ECAI 2023 paper.

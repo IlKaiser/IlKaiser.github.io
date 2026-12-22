@@ -1,0 +1,19 @@
+title: Marco Calamo
+description: >-
+  PhD candidate in Engineering in Computer Science at Sapienza University of Rome.
+  Large Language Models for software architecture, conceptual modeling and industrial AI.
+url: "https://ilkaiser.github.io"
+baseurl: ""
+lang: en
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - docs/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .bundle/

@@ -1,0 +1,25 @@
+---
+layout: default
+title: Publications
+heading: Publications
+permalink: /publications/
+description: Publications by Marco Calamo on LLMs, software architecture, conceptual modeling and industrial AI.
+---
+{% assign pubs = site.data.publications %}
+{% assign n_journal = pubs | where: "type", "journal" | size %}
+{% assign n_conf = pubs | where: "type", "conference" | size %}
+{% assign n_ws = pubs | where: "type", "workshop" | size %}
+{% assign n_ch = pubs | where: "type", "chapter" | size %}
+{% assign scholar = site.data.profile.links | where: "label", "Google Scholar" | first %}
+{% assign dblp = site.data.profile.links | where: "label", "dblp" | first %}
+<p class="page-lede">{{ pubs | size }} publications: {{ n_journal }} journal articles, {{ n_conf }} conference papers, {{ n_ws }} workshop papers and {{ n_ch }} book chapters. Also listed on {% if scholar.url != "" %}<a href="{{ scholar.url }}">Google Scholar</a> and {% endif %}<a href="{{ dblp.url }}">dblp</a>.</p>
+
+{% assign years = pubs | group_by: "year" | sort: "name" | reverse %}
+{% for y in years %}
+<section class="year-group" aria-labelledby="y{{ y.name }}">
+  <h2 id="y{{ y.name }}" class="year">{{ y.name }}</h2>
+  <ol class="pub-list">
+    {% for p in y.items %}{% include pub-entry.html pub=p %}{% endfor %}
+  </ol>
+</section>
+{% endfor %}

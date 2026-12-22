@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+{% include head.html %}
+</head>
+<body class="{{ page.body_class }}">
+<a class="skip-link" href="#main">Skip to content</a>
+{% include header.html %}
+<main id="main" class="wrap">
+{% if page.heading %}
+  <header class="page-head bleed">
+    <h1 class="page-title">{{ page.heading }}</h1>
+    {% if page.lede %}<p class="page-lede">{{ page.lede }}</p>{% endif %}
+  </header>
+{% endif %}
+{{ content }}
+</main>
+{% include footer.html %}
+</body>
+</html>

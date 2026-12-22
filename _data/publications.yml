@@ -1,0 +1,184 @@
+# Newest first within each year; the page groups by `year`.
+# type: journal | conference | workshop | chapter
+# venue_short is the label in the left column; venue is the full name.
+# Optional: doi, url, code, note. `key` is the BibTeX key.
+
+- key: calamo2026sosym
+  type: journal
+  year: 2026
+  title: Generating UML class diagrams as conceptual models through large language models
+  authors: [M. Calamo, M. Mecella, M. Snoeck]
+  venue_short: SoSyM
+  venue: Software and Systems Modeling
+  publisher: Springer
+  doi: 10.1007/s10270-026-01427-0
+
+- key: calamo2026ieeesw
+  type: journal
+  year: 2026
+  title: "From User Stories to Architectures: Using Large Language Model-Powered Agents to Design and Improve Microservice-Based Software"
+  authors: [M. Calamo, F. Monti, F. Spaziani, F. Leotta, M. Mecella]
+  venue_short: IEEE Software
+  venue: IEEE Software
+  volume: "43"
+  pages: 41–49
+  publisher: IEEE
+  doi: 10.1109/MS.2026.3668669
+
+- key: bianchini2026dia
+  type: conference
+  year: 2026
+  title: "Enhancing Industry 5.0 Assistance in Assembling Tasks with Large Language Models and Retrieval Augmented Generation: the DIA Framework"
+  authors: [F. Bianchini, M. Calamo, S. Colabianchi, F. Costantino, M. Mecella, J. Rossi, N. Sabetta]
+  venue_short: Procedia CS
+  venue: Procedia Computer Science
+  volume: "277"
+  pages: 1684–1693
+  publisher: Elsevier
+  doi: 10.1016/j.procs.2026.02.206
+
+- key: bianchini2026sette
+  type: conference
+  year: 2026
+  title: "SETTE: A Human-Centric Framework for Operator Safety Monitoring in Industry 5.0"
+  authors: [F. Bianchini, M. Calamo, M. Marinacci, J. Rossi, M. Mecella]
+  venue_short: Procedia CS
+  venue: Procedia Computer Science
+  volume: "277"
+  pages: 3800–3809
+  publisher: Elsevier
+  doi: 10.1016/j.procs.2026.02.415
+
+- key: verbruggen2025golden
+  type: workshop
+  year: 2025
+  title: Toward a Community-Curated Golden Dataset of UML Models
+  authors: [C. Verbruggen, L. Netz, P. Glaser, M. Scholz, C. Huemer, M. Calamo, B. Rumpe, M. Snoeck, D. Bork]
+  venue_short: MODELS-C
+  venue: ACM/IEEE 28th International Conference on Model Driven Engineering Languages and Systems Companion (MODELS-C)
+  pages: 43–50
+  publisher: IEEE
+  doi: 10.1109/MODELS-C68889.2025.00012
+
+- key: sepielli2025cloud
+  type: conference
+  year: 2025
+  title: LLM-Driven Cloud-Based Infrastructure Design
+  authors: [A. Sepielli, M. Calamo, F. Bianchini, F. De Luzi, M. Marinacci, F. Monti, J. Rossi, M. Mecella, P. Tamla, T. Krause, et al.]
+  venue_short: IEEE BIBM
+  venue: IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+  pages: 7224–7228
+  publisher: IEEE
+  doi: 10.1109/BIBM66473.2025.11356715
+
+- key: calamo2025bpmds
+  type: conference
+  year: 2025
+  title: Assessing the Suitability of Large Language Models in Generating UML Class Diagrams as Conceptual Models
+  authors: [M. Calamo, M. Mecella, M. Snoeck]
+  venue_short: BPMDS
+  venue: "Enterprise, Business-Process and Information Systems Modeling (BPMDS 2025), LNBIP"
+  pages: 211–226
+  publisher: Springer
+  doi: 10.1007/978-3-031-95397-2_13
+  code: https://github.com/IlKaiser/text2uml
+
+- key: bianchini2025aiai
+  type: conference
+  year: 2025
+  title: "Automating Industrial Quality Control: A Multimodal LLM and RAG Framework for Anomaly Detection"
+  authors: [F. Bianchini, M. Calamo, M. Marinacci, J. Rossi, M. Mecella]
+  venue_short: AIAI
+  venue: Artificial Intelligence Applications and Innovations (AIAI 2025), IFIP AICT
+  pages: 253–266
+  publisher: Springer
+  doi: 10.1007/978-3-031-96235-6_19
+
+- key: bianchini2025samba
+  type: conference
+  year: 2025
+  title: "SAMBA: A reference framework for Human-in-the-Loop in adaptive Smart Manufacturing"
+  authors: [F. Bianchini, M. Calamo, F. De Luzi, M. Macrì, M. Marinacci, J. G. Mathew, F. Monti, J. Rossi, F. Leotta, M. Mecella]
+  venue_short: Procedia CS
+  venue: Procedia Computer Science
+  volume: "253"
+  pages: 2257–2267
+  publisher: Elsevier
+  doi: 10.1016/j.procs.2025.01.286
+
+- key: bianchini2025martialis
+  type: conference
+  year: 2025
+  title: "MARTIALIS: An Open Framework for Knowledge Graphs-based Retrieval Augmented Generation"
+  authors: [E. Bianchini, F. Bianchini, M. Calamo, F. De Luzi, M. Macrì, M. Mecella]
+  venue_short: SEBD
+  venue: Italian Symposium on Advanced Database Systems (SEBD 2025)
+  pages: 105–114
+
+- key: calamo2025dummies
+  type: chapter
+  year: 2025
+  title: Large Language Models for Dummies
+  authors: [M. Calamo, M. Marinacci]
+  venue_short: Book chapter
+  venue: Engineering Information Systems with Large Language Models
+  pages: 33–59
+  publisher: Springer
+  doi: 10.1007/978-3-031-92285-5_3
+
+- key: calamo2025programming
+  type: chapter
+  year: 2025
+  title: Programming Large Language Models
+  authors: [M. Calamo, J. Rossi]
+  venue_short: Book chapter
+  venue: Engineering Information Systems with Large Language Models
+  pages: 111–137
+  publisher: Springer
+  doi: 10.1007/978-3-031-92285-5_6
+
+- key: bianchini2024summersoc
+  type: conference
+  year: 2024
+  title: A Service-Based Pipeline for Complex Linguistic Tasks Adopting LLMs and Knowledge Graphs
+  authors: [F. Bianchini, M. Calamo, F. De Luzi, M. Macrì, M. Mecella]
+  venue_short: SummerSOC
+  venue: Symposium and Summer School on Service-Oriented Computing (SummerSOC 2024), CCIS
+  pages: 145–161
+  publisher: Springer
+  doi: 10.1007/978-3-031-72578-4_8
+
+- key: bianchini2024caise
+  type: workshop
+  year: 2024
+  title: Enhancing Complex Linguistic Tasks Resolution Through Fine-Tuning LLMs, RAG and Knowledge Graphs (Short Paper)
+  authors: [F. Bianchini, M. Calamo, F. De Luzi, M. Macrì, M. Mecella]
+  venue_short: CAiSE Ws.
+  venue: Advanced Information Systems Engineering Workshops (CAiSE 2024), LNBIP
+  pages: 147–155
+  publisher: Springer
+  doi: 10.1007/978-3-031-61003-5_13
+
+- key: calamo2023cicero
+  type: conference
+  year: 2023
+  title: "CICERO: A GPT2-Based Writing Assistant to Investigate the Effectiveness of Specialized LLMs' Applications in e-Justice"
+  authors: [M. Calamo, F. De Luzi, M. Macrì, T. Mencattini, M. Mecella, et al.]
+  venue_short: ECAI
+  venue: "ECAI 2023, Frontiers in Artificial Intelligence and Applications"
+  volume: "372"
+  pages: 3196–3203
+  publisher: IOS Press
+  doi: 10.3233/FAIA230641
+  code: https://github.com/DIAG-Sapienza-BPM-Smart-Spaces/Cicero
+
+- key: calamo2023topkontrol
+  type: workshop
+  year: 2023
+  title: "TopKontrol: a monitoring and quality control system for the packaging production"
+  authors: [M. Calamo, A. De Franceschi, G. De Santis, F. Leotta, C. Mazzaroppi, J. G. Mathew, M. Mecella, F. Monti, C. Sabatino, L. Visani, et al.]
+  venue_short: CEUR-WS
+  venue: CEUR Workshop Proceedings
+  volume: "3413"
+  pages: 68–75
+  url: https://ceur-ws.org/Vol-3413/

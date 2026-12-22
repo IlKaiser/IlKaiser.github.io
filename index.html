@@ -1,0 +1,45 @@
+---
+layout: default
+body_class: home
+---
+{% assign me = site.data.profile %}
+<section class="hero bleed" aria-labelledby="hero-name">
+  <div class="hero-text">
+    <h1 id="hero-name" class="hero-name">Marco<br>Calamo</h1>
+    <div class="dimension" aria-hidden="true"><span>Ph.D. Nov 2023 – Jan 2027</span></div>
+    <p class="hero-role">{{ me.role }}, <a href="{{ me.department_url }}">{{ me.affiliation }}</a>.</p>
+    {% include profile-links.html %}
+  </div>
+  <figure class="portrait">
+    {% if me.photo != "" %}
+      <img src="{{ me.photo | relative_url }}" alt="Portrait of {{ me.name }}" width="220" height="264">
+    {% else %}
+      <span class="monogram" aria-hidden="true">MC</span>
+    {% endif %}
+  </figure>
+</section>
+
+<section class="section prose" aria-labelledby="about">
+  <h2 id="about" class="section-title">About</h2>
+  <p>I am a third-year Ph.D. candidate in Engineering in Computer Science at Sapienza University of Rome (DIAG). My research looks at how Large Language Models can be built into the design and evolution of software systems: architectures based on retrieval-augmented generation and knowledge graphs, automatic generation of conceptual models in model-driven engineering, and model-guided refactoring of legacy applications.</p>
+  <p>A second line of work concerns how industry and large organisations adopt AI. I have worked on Industry 4.0 and 5.0 projects (MICS Spoke 8, Electrospindle 4.0, TopKontrol) and, more recently, on GAINAfrica, where I study how to distil specialised language models for local deployment. Since 2025 I have collaborated with Prof. Monique Snoeck's group at KU Leuven, where I spent two research visits.</p>
+  <p>Alongside research I teach, currently as Adjunct Professor at Università San Raffaele, and I work with industry partners, most recently in a six-month applied research collaboration with Smart4Gen.</p>
+  <p class="topics"><span class="topics-label">Research topics</span> Large Language Models, Retrieval-Augmented Generation, Knowledge Graphs, Model-Driven Engineering, Software Architecture, Industry 4.0 and 5.0.</p>
+</section>
+
+<section class="section" aria-labelledby="news">
+  <h2 id="news" class="section-title">News</h2>
+  <ul class="dated-list">
+    {% for n in site.data.news %}
+    <li><span class="date">{{ n.date }}</span><span>{{ n.text }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="contact">
+  <h2 id="contact" class="section-title">Contact</h2>
+  <dl class="contact">
+    <dt>Email</dt><dd><a href="mailto:{{ me.email }}">{{ me.email }}</a></dd>
+    <dt>Address</dt><dd>{{ me.department }}<br>{{ me.address }}</dd>
+  </dl>
+</section>

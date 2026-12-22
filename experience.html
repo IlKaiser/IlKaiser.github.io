@@ -1,0 +1,28 @@
+---
+layout: default
+title: Experience
+heading: Experience
+permalink: /experience/
+description: Research positions, industry experience, education and talks of Marco Calamo.
+---
+{% assign sections = "positions|Positions,education|Education,talks|Talks" | split: "," %}
+{% for s in sections %}
+{% assign sp = s | split: "|" %}
+{% assign key = sp[0] %}
+{% assign items = site.data.experience[key] %}
+<section class="section" aria-labelledby="{{ sp[0] }}">
+  <h2 id="{{ sp[0] }}" class="section-title">{{ sp[1] }}</h2>
+  <ul class="entries">
+    {% for e in items %}
+    <li class="entry">
+      <span class="entry-when">{{ e.period }}</span>
+      <div>
+        <h3 class="entry-title">{{ e.title }}</h3>
+        <p class="entry-sub">{{ e.org }}{% if e.place %}, {{ e.place }}{% endif %}</p>
+        {% if e.text %}<p>{{ e.text }}</p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

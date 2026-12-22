@@ -1,0 +1,24 @@
+# Grouped by academic year, newest first.
+- year: "2025/26"
+  courses:
+    - name: Intelligenza Artificiale per la Ricerca Scientifica
+      role: Adjunct Professor (professore a contratto)
+      where: Università San Raffaele, B.Sc. in Computer and Applied AI Engineering
+    - name: Progettazione del Software
+      role: Teaching assistant, seminars
+      where: Sapienza University of Rome, B.Sc. in Computer Engineering
+
+- year: "2024/25"
+  courses:
+    - name: Basi di Dati
+      role: Teaching assistant, seminars
+      where: Sapienza University of Rome, B.Sc. in Management Engineering
+
+- year: "2023/24"
+  courses:
+    - name: Laboratory of Advanced Programming
+      role: Teaching assistant, seminars
+      where: Sapienza University of Rome, M.Sc. in Engineering in Computer Science
+    - name: Object-Oriented Programming
+      role: Contract professor, full course
+      where: ITS Lazio Digital

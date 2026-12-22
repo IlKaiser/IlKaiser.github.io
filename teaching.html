@@ -1,0 +1,23 @@
+---
+layout: default
+title: Teaching
+heading: Teaching
+permalink: /teaching/
+description: Courses and seminars taught by Marco Calamo.
+---
+{% for y in site.data.teaching %}
+<section class="section" aria-labelledby="ay{{ forloop.index }}">
+  <h2 id="ay{{ forloop.index }}" class="section-title">A.Y. {{ y.year }}</h2>
+  <ul class="entries entries-flat">
+    {% for c in y.courses %}
+    <li class="entry">
+      <div>
+        <h3 class="entry-title">{{ c.name }}</h3>
+        <p class="entry-sub">{{ c.role }}</p>
+        <p>{{ c.where }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

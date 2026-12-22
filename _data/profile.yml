@@ -1,0 +1,22 @@
+# Identity and profile links. Leave a url empty ("") to hide that link.
+name: Marco Calamo
+short_name: M. Calamo            # how your name appears in author lists (gets highlighted)
+role: PhD candidate in Engineering in Computer Science
+affiliation: Sapienza University of Rome
+department: Department of Computer, Control and Management Engineering (DIAG)
+department_url: https://www.diag.uniroma1.it
+email: calamo@diag.uniroma1.it
+address: Via Ariosto 25, 00185 Rome, Italy
+photo: /assets/img/profile.jpg   # empty ("") shows the monogram
+
+links:
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=aFfH4g4AAAAJ
+  - label: ORCID
+    url: ""                      # unconfirmed: https://orcid.org/0009-0006-2602-9604
+  - label: dblp
+    url: https://dblp.org/pid/349/4166.html
+  - label: GitHub
+    url: https://github.com/IlKaiser
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/marco-calamo-9766751a3/

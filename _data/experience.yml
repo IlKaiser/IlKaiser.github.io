@@ -1,0 +1,59 @@
+# Sections render in this order. Entries newest first.
+positions:
+  - title: Ph.D. candidate in Engineering in Computer Science
+    org: Sapienza University of Rome, DIAG
+    place: Rome, Italy
+    period: Nov 2023 – Jan 2027
+    text: >-
+      Software architectures built with LLMs, and how organisations and industry can adopt AI
+      effectively. Topics: LLMs, knowledge graphs, retrieval-augmented generation and prompt
+      engineering.
+
+  - title: Voluntary research fellow
+    org: KU Leuven, Research Centre for Information Systems Engineering (LIRIS)
+    place: Leuven, Belgium
+    period: Jan 2025 – Dec 2026
+    text: >-
+      With Prof. Monique Snoeck's group: LLMs for model-driven engineering, automatic generation
+      and evaluation of UML class diagrams, and community-curated benchmarks (with RWTH Aachen and
+      TU Wien). Research visits Jan–Apr 2025 and Jan–Apr 2026.
+
+  - title: AI research collaborator
+    org: Smart4Gen
+    place: Rome, Italy
+    period: Jul 2025 – Dec 2025
+    text: >-
+      Six-month applied research collaboration with Sapienza DIAG on AI-assisted design of HVAC
+      systems. I worked on the hydraulic flow algorithm and the simulation and validation service
+      integrated into the product prototype.
+
+  - title: Research scholarship, Giustizia Agile
+    org: Sapienza University of Rome
+    place: Rome, Italy
+    period: Aug 2022 – Oct 2023
+    text: >-
+      Process reengineering and automated statistics for the Criminal Court of Rome.
+
+  - title: Research contract, TopKontrol
+    org: Sapienza University of Rome
+    place: Rome, Italy
+    period: 2020 – 2021
+    text: >-
+      Packaging quality monitoring with an industrial partner.
+
+education:
+  - title: M.Sc. in Engineering in Computer Science, 110/110 cum laude
+    org: Sapienza University of Rome
+    period: 2020 – 2022
+    text: >-
+      Thesis: Design and Implementation of an Industry 4.0 Architecture for Smart Die-Cutters.
+  - title: B.Sc. in Engineering in Computer Science, 110/110
+    org: Sapienza University of Rome
+    period: 2017 – 2020
+
+talks:
+  - title: "Keynote: Design of Microservice-based Systems with LLMs"
+    org: LLM-SOA Workshop at CAiSE 2026
+    place: Verona, Italy
+    period: Jun 2026
+    text: With Massimo Mecella and Flavia Monti.

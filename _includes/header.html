@@ -1,0 +1,14 @@
+{% assign nav = "/|About,/publications/|Publications,/projects/|Projects,/experience/|Experience,/teaching/|Teaching" | split: "," %}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.data.profile.name }}</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        {% for item in nav %}
+          {% assign parts = item | split: "|" %}
+          <li><a href="{{ parts[0] | relative_url }}"{% if page.url == parts[0] %} aria-current="page"{% endif %}>{{ parts[1] }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

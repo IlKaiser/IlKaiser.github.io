@@ -1,0 +1,37 @@
+---
+layout: default
+title: Projects
+heading: Projects
+permalink: /projects/
+description: Research and industry projects Marco Calamo has worked on.
+---
+{% assign groups = "ongoing|Ongoing,finished|Finished" | split: "," %}
+{% for g in groups %}
+{% assign gp = g | split: "|" %}
+{% assign items = site.data.projects | where: "status", gp[0] %}
+<section class="section" aria-labelledby="{{ gp[0] }}">
+  <h2 id="{{ gp[0] }}" class="section-title">{{ gp[1] }}</h2>
+  <ul class="entries">
+    {% for p in items %}
+    <li class="entry">
+      <span class="entry-when">{{ p.period }}</span>
+      <div>
+        <h3 class="entry-title">{{ p.name }}</h3>
+        <p class="entry-sub">{{ p.role }}{% if p.funding %}. {{ p.funding }}{% endif %}</p>
+        <p>{{ p.summary }}</p>
+        {% if p.link %}<p class="entry-links"><a href="{{ p.link }}">{{ p.link_label | default: "Link" }}</a></p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<section class="section" aria-labelledby="code">
+  <h2 id="code" class="section-title">Code</h2>
+  <ul class="code-list">
+    {% for c in site.data.code %}
+    <li><a href="{{ c.url }}">{{ c.name }}</a><span>{{ c.summary }}</span></li>
+    {% endfor %}
+  </ul>
+</section>

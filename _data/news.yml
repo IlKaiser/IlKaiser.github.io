@@ -1,0 +1,22 @@
+# Newest first. `date` is free text shown as-is.
+- date: Sep 2026
+  text: >-
+    Journal article on generating UML class diagrams with LLMs published in
+    <em>Software and Systems Modeling</em>.
+- date: Jun 2026
+  text: >-
+    Keynote at the LLM-SOA workshop at CAiSE 2026 in Verona: <em>Design of
+    Microservice-based Systems with LLMs</em>, with Massimo Mecella and Flavia Monti.
+- date: 2026
+  text: >-
+    <em>From User Stories to Architectures</em> published in <em>IEEE Software</em>.
+- date: Jan 2026
+  text: >-
+    Second research visit at KU Leuven, working on the ARTHUR framework for
+    model-guided refactoring of legacy applications.
+- date: Jan 2026
+  text: Started work on GAINAfrica, distilling specialised LLMs for local deployment.
+- date: 2025/26
+  text: >-
+    Adjunct Professor of <em>Intelligenza Artificiale per la Ricerca Scientifica</em>
+    at Università San Raffaele.
