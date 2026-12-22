@@ -7,7 +7,7 @@ baseurl: ""
 lang: en
 
 # Search Console: paste the content="..." value of Google's HTML-tag verification here.
-google_site_verification: ""
+google_site_verification: "QNfG0oW9JMUNccjM8QqeSShk7RQnxwII2iNieF__m8c"
 
 plugins:
   - jekyll-sitemap
